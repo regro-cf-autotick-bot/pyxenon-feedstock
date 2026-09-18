@@ -13,7 +13,7 @@ source:
     - setupwin.patch  # [win]
 
 build:
-  script: {{ PYTHON }} -m pip install . -vv
+  script: PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
   number: 2
 
 requirements:
